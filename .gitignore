@@ -1,0 +1,19 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+build/
+
+# WebAssembly (generated)
+web/atm.js
+web/atm.wasm
+web/atm.data
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
